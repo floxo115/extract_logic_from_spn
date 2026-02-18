@@ -1,4 +1,4 @@
 OUT_CHANNELS = 10
 MIN_PROB = 0.8
-P_MIN = 0.45
-P_MAX = 0.55
+P_MIN = 0.2
+P_MAX = 0.8
